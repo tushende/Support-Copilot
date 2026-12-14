@@ -1,0 +1,16 @@
+﻿label,model,task,correctness,completeness,format,tone,total
+main,gemini-3.8-flash,summarise,2,2,1,1,6
+older,gemini-3.1-flash-lite,summarise,2,2,2,2,8
+small,gemini-3.5-flash-lite,summarise,2,2,2,2,8
+small,gemini-3.5-flash-lite,extract,1,1,2,2,6
+main,gemini-3.8-flash,extract,2,2,2,2,8
+older,gemini-3.1-flash-lite,extract,2,2,2,2,8
+small,gemini-3.5-flash-lite,reason,2,2,2,2,8
+main,gemini-3.8-flash,reason,1,1,1,1,4
+older,gemini-3.1-flash-lite,reason,2,2,2,2,8
+older,gemini-3.1-flash-lite,code,2,2,2,2,8
+main,gemini-3.8-flash,code,1,2,1,2,6
+small,gemini-3.5-flash-lite,code,2,2,2,2,8
+main,gemini-3.8-flash,translate,2,2,2,2,8
+older,gemini-3.1-flash-lite,translate,1,1,2,2,6
+small,gemini-3.5-flash-lite,translate,1,2,1,2,6
