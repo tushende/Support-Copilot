@@ -1,0 +1,122 @@
+[
+ {
+  "id": 1,
+  "text": "I was charged twice for my March invoice. Please refund the duplicate.",
+  "category": "billing",
+  "priority": "high"
+ },
+ {
+  "id": 2,
+  "text": "The app crashes every time I open the reports page.",
+  "category": "technical",
+  "priority": "high"
+ },
+ {
+  "id": 3,
+  "text": "How do I change the email address on my account?",
+  "category": "account",
+  "priority": "low"
+ },
+ {
+  "id": 4,
+  "text": "My order was supposed to arrive last week and tracking has not moved.",
+  "category": "shipping",
+  "priority": "medium"
+ },
+ {
+  "id": 5,
+  "text": "Can I get a copy of last year's invoices for tax filing?",
+  "category": "billing",
+  "priority": "low"
+ },
+ {
+  "id": 6,
+  "text": "I cannot log in; the password reset email never arrives.",
+  "category": "account",
+  "priority": "high"
+ },
+ {
+  "id": 7,
+  "text": "The export to CSV button does nothing in Firefox.",
+  "category": "technical",
+  "priority": "medium"
+ },
+ {
+  "id": 8,
+  "text": "Where is my parcel? Tracking says delivered but I received nothing.",
+  "category": "shipping",
+  "priority": "high"
+ },
+ {
+  "id": 9,
+  "text": "Please upgrade my plan from Basic to Pro starting next month.",
+  "category": "billing",
+  "priority": "low"
+ },
+ {
+  "id": 10,
+  "text": "API returns 500 errors since this morning, our production is down.",
+  "category": "technical",
+  "priority": "high"
+ },
+ {
+  "id": 11,
+  "text": "I want to delete my account and all my data.",
+  "category": "account",
+  "priority": "medium"
+ },
+ {
+  "id": 12,
+  "text": "The package arrived damaged, the box was crushed.",
+  "category": "shipping",
+  "priority": "medium"
+ },
+ {
+  "id": 13,
+  "text": "Do you offer a student discount?",
+  "category": "other",
+  "priority": "low"
+ },
+ {
+  "id": 14,
+  "text": "Dashboard charts load very slowly after the last update.",
+  "category": "technical",
+  "priority": "medium"
+ },
+ {
+  "id": 15,
+  "text": "Someone else may have accessed my account, I see unknown logins.",
+  "category": "account",
+  "priority": "high"
+ },
+ {
+  "id": 16,
+  "text": "I need to update the credit card on file before it expires.",
+  "category": "billing",
+  "priority": "low"
+ },
+ {
+  "id": 17,
+  "text": "Your newsletter has a typo in the headline.",
+  "category": "other",
+  "priority": "low"
+ },
+ {
+  "id": 18,
+  "text": "Delivery address was wrong on my order, can you change it before shipping?",
+  "category": "shipping",
+  "priority": "medium"
+ },
+ {
+  "id": 19,
+  "text": "Single sign-on with our identity provider fails with an error code 403.",
+  "category": "technical",
+  "priority": "high"
+ },
+ {
+  "id": 20,
+  "text": "I would like to speak to a manager about my recent experience.",
+  "category": "other",
+  "priority": "medium"
+ }
+]

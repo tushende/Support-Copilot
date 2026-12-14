@@ -1,0 +1,82 @@
+[
+ {
+  "q": "How long do password reset links last?",
+  "expected": "password_reset.md"
+ },
+ {
+  "q": "What is the first response time for high priority tickets?",
+  "expected": "sla.md"
+ },
+ {
+  "q": "How soon are duplicate charges refunded?",
+  "expected": "refund_policy.md"
+ },
+ {
+  "q": "After how many days is a monthly plan no longer refundable?",
+  "expected": "refund_policy.md"
+ },
+ {
+  "q": "How long does express shipping take?",
+  "expected": "shipping.md"
+ },
+ {
+  "q": "Within how many days must damaged items be reported?",
+  "expected": "shipping.md"
+ },
+ {
+  "q": "What happens after 5 failed login attempts?",
+  "expected": "password_reset.md"
+ },
+ {
+  "q": "Who handles suspected account compromise?",
+  "expected": "escalation.md"
+ },
+ {
+  "q": "How long does account deletion take to process?",
+  "expected": "data_privacy.md"
+ },
+ {
+  "q": "How long do backups keep personal data after deletion?",
+  "expected": "data_privacy.md"
+ },
+ {
+  "q": "How do I reset my password?",
+  "expected": "password_reset.md"
+ },
+ {
+  "q": "What is the resolution target for low priority tickets?",
+  "expected": "sla.md"
+ },
+ {
+  "q": "Which refunds are always paid in full?",
+  "expected": "refund_policy.md"
+ },
+ {
+  "q": "How fast is express delivery?",
+  "expected": "shipping.md"
+ },
+ {
+  "q": "Who handles outages affecting many customers?",
+  "expected": "escalation.md"
+ },
+ {
+  "q": "Can I export my data?",
+  "expected": "data_privacy.md"
+ },
+ {
+  "q": "What is the refund window for monthly plans?",
+  "expected": "refund_policy.md"
+ },
+ {
+  "q": "When do tracking updates appear?",
+  "expected": "shipping.md"
+ },
+ {
+  "q": "What is the first response SLA for medium priority tickets?",
+  "expected": "sla.md"
+ },
+ {
+  "q": "What should I do if no reset email arrives?",
+  "expected": "password_reset.md"
+ }
+]

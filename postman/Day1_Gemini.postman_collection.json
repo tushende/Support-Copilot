@@ -1,0 +1,209 @@
+{
+  "info": {
+    "name": "Day 1 - Gemini REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Day 1 demo: an LLM call is just an HTTPS request. Set the collection variable api_key to your Google AI Studio key."
+  },
+  "variable": [
+    {
+      "key": "api_key",
+      "value": "PASTE-YOUR-KEY"
+    },
+    {
+      "key": "model",
+      "value": "gemini-3.8-flash"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. List models",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-goog-api-key",
+            "value": "{{api_key}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://generativelanguage.googleapis.com/v1beta/models",
+          "protocol": "https",
+          "host": [
+            "generativelanguage",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "v1beta",
+            "models"
+          ]
+        },
+        "description": "Which models can my key use?"
+      }
+    },
+    {
+      "name": "2. Count tokens (free)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-goog-api-key",
+            "value": "{{api_key}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://generativelanguage.googleapis.com/v1beta/models/{{model}}:countTokens",
+          "protocol": "https",
+          "host": [
+            "generativelanguage",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "v1beta",
+            "models",
+            "{{model}}:countTokens"
+          ]
+        },
+        "description": "How many tokens is my prompt? No answer is generated.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"contents\": [\n    {\n      \"parts\": [\n        {\n          \"text\": \"In two sentences, explain what a token is to a new developer.\"\n        }\n      ]\n    }\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "3. Generate - temperature 0",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-goog-api-key",
+            "value": "{{api_key}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://generativelanguage.googleapis.com/v1beta/models/{{model}}:generateContent",
+          "protocol": "https",
+          "host": [
+            "generativelanguage",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "v1beta",
+            "models",
+            "{{model}}:generateContent"
+          ]
+        },
+        "description": "Send 3 times: answers should be almost identical.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"contents\": [\n    {\n      \"parts\": [\n        {\n          \"text\": \"In two sentences, explain what a token is to a new developer.\"\n        }\n      ]\n    }\n  ],\n  \"generationConfig\": {\n    \"temperature\": 0,\n    \"thinkingConfig\": {\n      \"thinkingLevel\": \"low\"\n    }\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "4. Generate - temperature 1.5",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-goog-api-key",
+            "value": "{{api_key}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://generativelanguage.googleapis.com/v1beta/models/{{model}}:generateContent",
+          "protocol": "https",
+          "host": [
+            "generativelanguage",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "v1beta",
+            "models",
+            "{{model}}:generateContent"
+          ]
+        },
+        "description": "Send 3 times: answers vary.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"contents\": [\n    {\n      \"parts\": [\n        {\n          \"text\": \"In two sentences, explain what a token is to a new developer.\"\n        }\n      ]\n    }\n  ],\n  \"generationConfig\": {\n    \"temperature\": 1.5,\n    \"thinkingConfig\": {\n      \"thinkingLevel\": \"low\"\n    }\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "5. Generate - with system instruction and max tokens",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-goog-api-key",
+            "value": "{{api_key}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://generativelanguage.googleapis.com/v1beta/models/{{model}}:generateContent",
+          "protocol": "https",
+          "host": [
+            "generativelanguage",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "v1beta",
+            "models",
+            "{{model}}:generateContent"
+          ]
+        },
+        "description": "Look at usageMetadata in the response: promptTokenCount, candidatesTokenCount, thoughtsTokenCount.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"systemInstruction\": {\n    \"parts\": [\n      {\n        \"text\": \"You are a support agent for an Indian e-commerce company. Answer in under 40 words.\"\n      }\n    ]\n  },\n  \"contents\": [\n    {\n      \"parts\": [\n        {\n          \"text\": \"My parcel has not moved for 4 days. What should I do?\"\n        }\n      ]\n    }\n  ],\n  \"generationConfig\": {\n    \"maxOutputTokens\": 200,\n    \"thinkingConfig\": {\n      \"thinkingLevel\": \"low\"\n    }\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

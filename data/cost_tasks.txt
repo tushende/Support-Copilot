@@ -1,0 +1,25 @@
+I was charged twice for my March invoice. Please refund the duplicate.
+The app crashes every time I open the reports page.
+How do I change the email address on my account?
+My order was supposed to arrive last week and tracking has not moved.
+Can I get a copy of last year's invoices for tax filing?
+I cannot log in; the password reset email never arrives.
+The export to CSV button does nothing in Firefox.
+Where is my parcel? Tracking says delivered but I received nothing.
+Please upgrade my plan from Basic to Pro starting next month.
+API returns 500 errors since this morning, our production is down.
+I want to delete my account and all my data.
+The package arrived damaged, the box was crushed.
+Do you offer a student discount?
+Dashboard charts load very slowly after the last update.
+Someone else may have accessed my account, I see unknown logins.
+I need to update the credit card on file before it expires.
+Your newsletter has a typo in the headline.
+Delivery address was wrong on my order, can you change it before shipping?
+Single sign-on with our identity provider fails with an error code 403.
+I would like to speak to a manager about my recent experience.
+How long do password reset links last?
+What is the first response time for high priority tickets?
+How soon are duplicate charges refunded?
+After how many days is a monthly plan no longer refundable?
+How long does express shipping take?

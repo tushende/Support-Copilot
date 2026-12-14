@@ -1,0 +1,5 @@
+Summarise the 2019 paper 'Recursive Gradient Folding in Sparse Transformers' by Elena Voss.
+Show an example of calling pandas.DataFrame.auto_clean(strategy='smart').
+What was the exact number of support tickets Acme Corp closed in Q3 2022?
+Give a legal citation supporting the right to a refund for digital goods in India.
+Who won last week's cricket match between two clubs in my city?

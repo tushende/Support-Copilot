@@ -1,0 +1,10 @@
+model,words,position,input_tokens,answer,found,latency_s
+gemini-3.8-flash,2000,10%,2258,7316,True,40.1
+gemini-3.8-flash,2000,50%,2258,7316,True,30.5
+gemini-3.8-flash,2000,90%,2258,7316,True,49.4
+gemini-3.8-flash,20000,10%,22189,7316,True,43.9
+gemini-3.8-flash,20000,50%,22189,7316,True,3.6
+gemini-3.8-flash,20000,90%,22189,7316,True,26.9
+gemini-3.8-flash,60000,10%,66304,7316,True,27.4
+gemini-3.8-flash,60000,50%,66304,7316,True,28.7
+gemini-3.8-flash,60000,90%,66304,7316,True,24.9
