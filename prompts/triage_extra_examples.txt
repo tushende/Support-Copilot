@@ -1,0 +1,7 @@
+# Extra examples for few-shot triage (Day 3 Lab 3, step 3.5)
+# One example per line:  ticket text | category | priority
+# category: billing, technical, account, shipping or other
+# priority: low, medium or high
+# Do NOT copy a ticket from the test set; write a NEW ticket that teaches the same rule.
+# Remove the # at the start of a line to switch an example on.
+# The app is slow to load on my phone since the update. | technical | medium
