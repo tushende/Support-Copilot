@@ -1,0 +1,146 @@
+[
+ {
+  "id": 1,
+  "status": "valid",
+  "fields": {
+   "customer_name": "Priya Sharma",
+   "order_id": "ORD-44821",
+   "amount_inr": 1499.0,
+   "issue_type": "billing",
+   "urgency": "high",
+   "refund_requested": true,
+   "summary": "Priya Sharma was charged twice for order ORD-44821 and requests a refund for the extra payment."
+  },
+  "wrong": []
+ },
+ {
+  "id": 2,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": "77310",
+   "amount_inr": null,
+   "issue_type": "shipping",
+   "urgency": "low",
+   "refund_requested": false,
+   "summary": "Customer reports that the parcel for order 77310 has not arrived and tracking is stuck."
+  },
+  "wrong": [
+   "urgency"
+  ]
+ },
+ {
+  "id": 3,
+  "status": "valid",
+  "fields": {
+   "customer_name": "Rahul",
+   "order_id": null,
+   "amount_inr": null,
+   "issue_type": "technical",
+   "urgency": "medium",
+   "refund_requested": false,
+   "summary": "The app crashes every time the customer opens My Orders on Android."
+  },
+  "wrong": []
+ },
+ {
+  "id": 4,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": null,
+   "amount_inr": null,
+   "issue_type": "account",
+   "urgency": "high",
+   "refund_requested": false,
+   "summary": "Customer requests immediate account lockout due to unauthorized password change and suspicious OTP."
+  },
+  "wrong": []
+ },
+ {
+  "id": 5,
+  "status": "valid",
+  "fields": {
+   "customer_name": "Anil Kumar",
+   "order_id": "INV/2026/0932",
+   "amount_inr": 12400.0,
+   "issue_type": "billing",
+   "urgency": "medium",
+   "refund_requested": false,
+   "summary": "Customer reports incorrect billing amount on invoice INV/2026/0932."
+  },
+  "wrong": [
+   "urgency"
+  ]
+ },
+ {
+  "id": 6,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": null,
+   "amount_inr": null,
+   "issue_type": "shipping",
+   "urgency": "low",
+   "refund_requested": false,
+   "summary": "Customer is asking if delivery is available to Port Blair."
+  },
+  "wrong": []
+ },
+ {
+  "id": 7,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": "58102",
+   "amount_inr": 2300.0,
+   "issue_type": "shipping",
+   "urgency": "high",
+   "refund_requested": true,
+   "summary": "Mixer grinder arrived broken in a crushed box, and the customer requests a refund."
+  },
+  "wrong": []
+ },
+ {
+  "id": 8,
+  "status": "valid",
+  "fields": {
+   "customer_name": "Meera",
+   "order_id": null,
+   "amount_inr": null,
+   "issue_type": "account",
+   "urgency": "low",
+   "refund_requested": false,
+   "summary": "Customer is asking how to change the email address on her account."
+  },
+  "wrong": []
+ },
+ {
+  "id": 9,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": "90017",
+   "amount_inr": null,
+   "issue_type": "shipping",
+   "urgency": "low",
+   "refund_requested": false,
+   "summary": "Customer is asking for the delivery date of order 90017."
+  },
+  "wrong": []
+ },
+ {
+  "id": 10,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": "ORD-51236",
+   "amount_inr": 850.0,
+   "issue_type": "billing",
+   "urgency": "high",
+   "refund_requested": true,
+   "summary": "Payment of 850 rupees failed via UPI for order ORD-51236 and refund is requested."
+  },
+  "wrong": []
+ }
+]

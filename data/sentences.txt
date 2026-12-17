@@ -1,0 +1,32 @@
+# 30 sentences for Lab 4. One per line. Lines starting with # are ignored.
+# Topics: refunds, delivery, passwords, app problems, payments, account changes.
+I was charged twice for the same order.
+My card shows two payments for one purchase.
+Please give me my money back for the duplicate payment.
+How long does a refund take to reach my bank?
+Can I cancel my annual plan and get the money back?
+My parcel has not arrived yet.
+The courier says delivered but I never received the package.
+When will my order be shipped?
+Do you deliver to remote islands?
+The box was damaged when it reached me.
+I forgot my password.
+The reset link in my email has expired.
+I cannot log in to my account.
+Someone else logged into my account.
+My account got locked after too many attempts.
+The app crashes when I open my orders.
+The mobile application freezes on the payment screen.
+The website is very slow today.
+I get an error message when I upload a photo.
+The page goes blank after I tap checkout.
+My UPI payment failed but money was debited.
+Can I pay with a credit card in installments?
+The discount coupon is not working at checkout.
+Why was GST added to my bill?
+I want to change the email address on my profile.
+How do I update my delivery address?
+Please delete my account and all my data.
+Can I add a second phone number to my account?
+Your support team was very helpful, thank you.
+I love the new design of the app.

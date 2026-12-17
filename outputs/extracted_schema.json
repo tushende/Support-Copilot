@@ -1,0 +1,148 @@
+[
+ {
+  "id": 1,
+  "status": "valid",
+  "fields": {
+   "customer_name": "Priya Sharma",
+   "order_id": "ORD-44821",
+   "amount_inr": 1499.0,
+   "issue_type": "billing",
+   "urgency": "high",
+   "refund_requested": true,
+   "summary": "Customer Priya Sharma was charged twice for order ORD-44821 and requests a refund."
+  },
+  "wrong": []
+ },
+ {
+  "id": 2,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": "77310",
+   "amount_inr": null,
+   "issue_type": "shipping",
+   "urgency": "low",
+   "refund_requested": false,
+   "summary": "Customer is checking on delayed shipping for order 77310."
+  },
+  "wrong": [
+   "urgency"
+  ]
+ },
+ {
+  "id": 3,
+  "status": "valid",
+  "fields": {
+   "customer_name": "Rahul",
+   "order_id": null,
+   "amount_inr": null,
+   "issue_type": "technical",
+   "urgency": "medium",
+   "refund_requested": false,
+   "summary": "Rahul reports the app crashes when opening My Orders on Android."
+  },
+  "wrong": []
+ },
+ {
+  "id": 4,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": null,
+   "amount_inr": null,
+   "issue_type": "account",
+   "urgency": "high",
+   "refund_requested": false,
+   "summary": "Customer's account password was changed without authorization and they want it locked immediately."
+  },
+  "wrong": []
+ },
+ {
+  "id": 5,
+  "status": "valid",
+  "fields": {
+   "customer_name": "Anil Kumar",
+   "order_id": "INV/2026/0932",
+   "amount_inr": 12400.0,
+   "issue_type": "billing",
+   "urgency": "medium",
+   "refund_requested": false,
+   "summary": "Anil Kumar reports an incorrect invoice amount and requests a fix."
+  },
+  "wrong": [
+   "urgency"
+  ]
+ },
+ {
+  "id": 6,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": null,
+   "amount_inr": null,
+   "issue_type": "shipping",
+   "urgency": "low",
+   "refund_requested": false,
+   "summary": "Customer asks if delivery is available to Port Blair."
+  },
+  "wrong": []
+ },
+ {
+  "id": 7,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": "#58102",
+   "amount_inr": 2300.0,
+   "issue_type": "shipping",
+   "urgency": "high",
+   "refund_requested": true,
+   "summary": "Customer received a broken mixer grinder in a crushed box and requests a refund."
+  },
+  "wrong": [
+   "order_id"
+  ]
+ },
+ {
+  "id": 8,
+  "status": "valid",
+  "fields": {
+   "customer_name": "Meera",
+   "order_id": null,
+   "amount_inr": null,
+   "issue_type": "account",
+   "urgency": "low",
+   "refund_requested": false,
+   "summary": "Meera is asking how to change the email address on her account."
+  },
+  "wrong": []
+ },
+ {
+  "id": 9,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": "90017",
+   "amount_inr": null,
+   "issue_type": "shipping",
+   "urgency": "low",
+   "refund_requested": false,
+   "summary": "The customer is asking for the delivery date of their order."
+  },
+  "wrong": []
+ },
+ {
+  "id": 10,
+  "status": "valid",
+  "fields": {
+   "customer_name": null,
+   "order_id": "ORD-51236",
+   "amount_inr": 850.0,
+   "issue_type": "billing",
+   "urgency": "high",
+   "refund_requested": true,
+   "summary": "Payment of 850 rupees failed and money was debited for order ORD-51236."
+  },
+  "wrong": []
+ }
+]

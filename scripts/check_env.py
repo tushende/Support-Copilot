@@ -17,7 +17,7 @@ def show(label, good, detail=""):
 
 
 show("Python 3.12+", sys.version_info >= (3, 12), sys.version.split()[0])
-for pkg in ("dotenv", "google.genai", "numpy", "tiktoken", "pydantic"):
+for pkg in ("dotenv", "google.genai", "numpy", "tiktoken", "pydantic", "pytest", "chromadb"):
     try:
         importlib.import_module(pkg)
         show(f"package {pkg}", True)
@@ -46,6 +46,12 @@ if has_key:
         for m in (config.GEMINI_MODEL, config.GEMINI_MODEL_2, config.GEMINI_MODEL_3):
             show(f"model {m} available", m in names,
                  "" if m in names else "-> pick another ID from the list below and put it in .env")
+        try:
+            from copilot.llm import embed
+            v = embed(["hello world"])
+            show(f"embedding model {config.GEMINI_EMBED}", v.shape == (1, config.EMBED_DIM), f"(vector of {v.shape[1]} numbers)")
+        except Exception as e:  # noqa: BLE001
+            show(f"embedding model {config.GEMINI_EMBED}", False, f"-> {e}")
         print("\nGemini text models your key can use:")
         for n in sorted(gen):
             print("   ", n)

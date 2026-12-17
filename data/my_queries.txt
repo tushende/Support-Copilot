@@ -1,0 +1,5 @@
+# Lab 6: add your own test questions here, one per line:  question | expected file name
+# Remove the # at the start of a line to switch it on. Use file names from data/kb or data/project_docs.
+# Can I return groceries? | returns_exchanges.md
+# How long do reward points last? | loyalty_rewards.md
+Am I eligibale as customer to get loyalty rewards or coupon | loyalty_rewards.md

@@ -29,15 +29,17 @@ def client():
     return _client
 
 
-def _config(system, temperature, json_mode, thinking, max_tokens):
+def _config(system, temperature, json_mode, thinking, max_tokens, schema=None):
     from google.genai import types
     kw = {}
     if system:
         kw["system_instruction"] = system
     if temperature is not None:
         kw["temperature"] = temperature
-    if json_mode:
+    if json_mode or schema is not None:
         kw["response_mime_type"] = "application/json"
+    if schema is not None:
+        kw["response_schema"] = schema  # a Pydantic model (Day 4): Gemini must follow it
     if thinking:
         kw["thinking_config"] = types.ThinkingConfig(thinking_level=thinking)
     if max_tokens:
@@ -48,7 +50,7 @@ def _config(system, temperature, json_mode, thinking, max_tokens):
 def chat(prompt: str, system: str | None = None, temperature: float | None = None,
          model: str | None = None, json_mode: bool = False,
          thinking: str | None = "default", max_tokens: int | None = None,
-         retries: int = 3) -> LLMResult:
+         retries: int = 3, schema=None) -> LLMResult:
     model = model or config.GEMINI_MODEL
     if thinking == "default":
         thinking = config.THINKING_LEVEL
@@ -57,7 +59,7 @@ def chat(prompt: str, system: str | None = None, temperature: float | None = Non
         try:
             r = client().models.generate_content(
                 model=model, contents=prompt,
-                config=_config(system, temperature, json_mode, thinking, max_tokens))
+                config=_config(system, temperature, json_mode, thinking, max_tokens, schema))
             break
         except Exception as e:  # noqa: BLE001 - keep the lab simple
             msg = str(e)
@@ -91,15 +93,32 @@ def count_tokens(text: str, model: str | None = None) -> int:
     return r.total_tokens or 0
 
 
-def embed(texts: list[str], batch: int = 64):
-    """Used from Day 5. Returns L2-normalised vectors as a NumPy array."""
+def embed(texts: list[str], task_type: str | None = None, batch: int = 64, retries: int = 3):
+    """Used from Day 5. Turns texts into L2-normalised vectors (a NumPy array, one row per text).
+
+    task_type helps Gemini make better vectors:
+      RETRIEVAL_DOCUMENT for texts you store, RETRIEVAL_QUERY for search questions,
+      SEMANTIC_SIMILARITY for comparing sentences with each other.
+    """
     import numpy as np
     from google.genai import types
+    cfg = {"output_dimensionality": config.EMBED_DIM}
+    if task_type:
+        cfg["task_type"] = task_type
     out: list[list[float]] = []
     for i in range(0, len(texts), batch):
-        r = client().models.embed_content(
-            model=config.GEMINI_EMBED, contents=texts[i:i + batch],
-            config=types.EmbedContentConfig(output_dimensionality=config.EMBED_DIM))
+        for attempt in range(retries + 1):
+            try:
+                r = client().models.embed_content(
+                    model=config.GEMINI_EMBED, contents=texts[i:i + batch],
+                    config=types.EmbedContentConfig(**cfg))
+                break
+            except Exception as e:  # noqa: BLE001
+                if ("429" in str(e) or "RESOURCE_EXHAUSTED" in str(e)) and attempt < retries:
+                    print("  rate limit hit - waiting 60 seconds, then retrying...")
+                    time.sleep(60)
+                    continue
+                raise
         out += [e.values for e in r.embeddings]
     v = np.array(out, dtype=np.float32)
     return v / np.linalg.norm(v, axis=1, keepdims=True)

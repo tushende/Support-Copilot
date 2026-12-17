@@ -3,3 +3,6 @@ google-genai
 numpy
 tiktoken
 pydantic
+# Day 4 and 5
+pytest
+chromadb

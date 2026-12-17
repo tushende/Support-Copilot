@@ -1,0 +1,14 @@
+[
+ {"q": "I paid twice for one order, when do I get the money back?", "expected": "refund_policy.md"},
+ {"q": "UPI payment failed but my bank shows the debit", "expected": "payments.md"},
+ {"q": "can I split the cost into monthly instalments", "expected": "payments.md"},
+ {"q": "how many days do I have to send back shoes", "expected": "returns_exchanges.md"},
+ {"q": "the courier marked it delivered but nothing came", "expected": "delivery_areas.md"},
+ {"q": "do you ship to Port Blair", "expected": "delivery_areas.md"},
+ {"q": "my reset link stopped working", "expected": "password_reset.md"},
+ {"q": "how do I switch on OTP for new devices", "expected": "account_settings.md"},
+ {"q": "app shuts down when I open it", "expected": "app_troubleshooting.md"},
+ {"q": "coupon code not accepted at checkout", "expected": "loyalty_rewards.md"},
+ {"q": "how fast must you reply to an urgent ticket", "expected": "sla.md"},
+ {"q": "who should handle a hacked account", "expected": "escalation.md"}
+]
